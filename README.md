@@ -14,7 +14,7 @@ Display different numbers between 0-9 at different current values.
 Circuit Design
 Circuit was fully done by myself with minor corrections/adjustments from our professor(specifically him pointing out where the common cathode pin was because I inverted some of my wires).
 
-![alt text](514e0156-13e6-4089-8646-6e5712bf6e28.jpg)
+![alt text](image.png)
 
 Components
 Arduino board: Arduino UNO R3
