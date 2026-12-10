@@ -47,4 +47,4 @@ How variable-resistance components function
 How to control individual LED segments
 How to use analog inputs to select numerical outputs
 
-See "references/sources.md" (references/sources.md) for the datasheet for the LED Display I used for reference.
+See [references/sources.md](references/sources.md) for the datasheet for the LED Display I used for reference.
